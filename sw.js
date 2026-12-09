@@ -4,7 +4,7 @@
 // el mismo origen (hectorfabiotorresc.github.io) y comparten el almacén de cachés, así que al activarse cada una borra
 // solo sus propias versiones viejas, nunca las de otro curso ni las de otra plataforma (audio-digital, consolas-audio).
 const PREFIJO = "tspm-fund-";
-const CACHE = PREFIJO + "v42";
+const CACHE = PREFIJO + "v43";
 // las muestras del piano no cambian entre versiones: caché propia que sobrevive a las actualizaciones (se bajan una sola vez)
 const PIANO = "tspm-piano-v1";
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(["./", "./index.html", "./manifest.webmanifest", "./icono.svg", "./icono-192.png", "./icono-512.png", "./apple-touch-icon.png", "./manual.html", "./mapa_plataforma.html"])).then(() => self.skipWaiting())); });
