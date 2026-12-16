@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "Fundamentos musicales · TSPM, Universidad de Caldas",
-  "short_name": "TSPM Fundamentos",
-  "description": "Fundamentos musicales: lecciones, práctica y recursos del Técnico en Sonido y Producción Musical.",
+  "name": "Fundamentos musicales · MPSD, Universidad de Caldas",
+  "short_name": "MPSD Fundamentos",
+  "description": "Fundamentos musicales: lecciones, práctica y recursos de la Maestría en Producción Musical y Diseño Sonoro.",
   "lang": "es-CO",
   "dir": "ltr",
   "start_url": "./#/inicio",

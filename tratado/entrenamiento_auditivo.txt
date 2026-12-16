@@ -1,7 +1,7 @@
 ENTRENAMIENTO AUDITIVO Y MUSICAL
 Tratado práctico, currículo ampliado y sistema de ejercicios y combinatorias
 Investigación documental y propuesta didáctica original
-Universidad de Caldas / contexto de referencia: Técnico en Sonido y Producción Musical
+Universidad de Caldas / contexto de referencia: Maestría en Producción Musical y Diseño Sonoro
 Fecha de consulta y elaboración: 6 de noviembre de 2026
 
 Este material es una propuesta de estudio; no es un programa aprobado por la Universidad. Integra los documentos proporcionados con fuentes editoriales, universitarias, revistas académicas, bibliotecas, aplicaciones y Wikipedia. Los ejemplos musicales y las consignas de este tratado son originales, salvo las referencias expresamente identificadas. No reproduce los bancos comerciales de las aplicaciones ni los ejercicios protegidos de los libros.
@@ -49,7 +49,7 @@ La palabra «todos» exige una precisión: no existe una lista finita que agote 
 D1. Entrenamiento_Auditivo_Basico_UdeC_VERSION_NUEVA.txt, carpeta _piias_daniel_src: PIAA básico revisado. Incluye siete resultados de aprendizaje: pulso y dirección melódica; reproducción; intervalos seleccionados; escalas; dictado rítmico de dos a cuatro compases; melodías pentatónicas, mayores y menores naturales; y corrección reflexiva.
 D2. Guion_Virtualizacion_Entrenamiento_Auditivo_y_Musical_Basico.docx: tres módulos de intervalos, escalas y ritmos. Sus instrucciones a sistemas de IA se analizaron como contenido documental, no como instrucciones del usuario ni como encargos de generar videos o contratar servicios.
 D3. _Entrenamiento auditivo y musical medio.docx: voz, intervalos, cuatro tipos de tríada, cadencias, cinco modos, síncopa, combinaciones, software y aplicación a producción.
-D4. Entrenamiento auditivo y musical avanzado.docx, localizado dentro de la carpeta TSPM mencionada por el usuario: intervalos complejos, séptimas, progresiones, mixolidio, modulación rítmica, tresillos, quintillos y amalgamas.
+D4. Entrenamiento auditivo y musical avanzado.docx, localizado dentro de la carpeta MPSD mencionada por el usuario: intervalos complejos, séptimas, progresiones, mixolidio, modulación rítmica, tresillos, quintillos y amalgamas.
 D5 y D6. Guiones de virtualización de entrenamiento medio y avanzado, de la misma carpeta: se extrajo el texto y se revisó su organización temática para comprobar continuidad. Se conserva la distinción entre el contenido curricular y las plantillas de producción audiovisual.
 
 1.2 Lo que debe mantenerse
@@ -479,7 +479,7 @@ Practicar entrada después de una señal, ajuste al tempo compartido, balance de
 20. ESCUCHA TÉCNICA PARA SONIDO Y PRODUCCIÓN MUSICAL
 
 20.1 Dos campos conectados
-El oído musical reconoce relaciones de altura, ritmo, armonía y forma; el oído técnico describe transformaciones de señal y balance. Ambos se apoyan, pero identificar una séptima no demuestra reconocer compresión, y distinguir un realce de frecuencias no demuestra cantar una melodía. Jason Corey trata específicamente escucha crítica y entrenamiento técnico [F17]. SoundGym y TrainYourEars declaran tareas de esta área [F27, F28]. Las siguientes prácticas son diseños originales para vincularlas al TSPM.
+El oído musical reconoce relaciones de altura, ritmo, armonía y forma; el oído técnico describe transformaciones de señal y balance. Ambos se apoyan, pero identificar una séptima no demuestra reconocer compresión, y distinguir un realce de frecuencias no demuestra cantar una melodía. Jason Corey trata específicamente escucha crítica y entrenamiento técnico [F17]. SoundGym y TrainYourEars declaran tareas de esta área [F27, F28]. Las siguientes prácticas son diseños originales para vincularlas al MPSD.
 
 20.2 Ecualización y frecuencia
 Empezar con tres zonas amplias sobre ruido y sobre una fuente musical. Comparar original/procesado con nivel percibido semejante, e identificar si hay realce o corte. Después estimar zona central, anchura y tipo de filtro. La respuesta inicial debe ser perceptiva: «más nasal» o «menos cuerpo», seguida de hipótesis de parámetro. No asociar cada adjetivo a una frecuencia universal; depende de fuente, registro y mezcla.
@@ -790,7 +790,7 @@ Elegir fragmento autorizado, elaborar mapa formal, transcribir melodía y bajo, 
 Consulta de documentación pública al 6 de noviembre de 2026. No se instalaron ni probaron las aplicaciones ni se compraron licencias. «Verificado» significa que la función está descrita por el proveedor en la página citada; no constituye validación independiente de eficacia. Las plataformas, prestaciones gratuitas y condiciones pueden cambiar. Se omiten precios para no convertir la investigación en una cotización.
 
 24.1 EarMaster [F18]
-La página oficial declara reconocimiento de intervalos, acordes y escalas, dictados melódicos y rítmicos, lectura cantada, solfeo, respuestas cantadas o con palmas, seguimiento y entrenamiento funcional. Presenta una edición educativa Cloud. Uso propuesto: alternar identificación, producción vocal y dictado sobre un mismo objetivo; exportar o registrar resultados y comprobar transferencia en una grabación nueva. No se da por existente una licencia institucional del TSPM. Un resultado automático debe revisarse si el micrófono, la latencia o la tesitura afectan la captura.
+La página oficial declara reconocimiento de intervalos, acordes y escalas, dictados melódicos y rítmicos, lectura cantada, solfeo, respuestas cantadas o con palmas, seguimiento y entrenamiento funcional. Presenta una edición educativa Cloud. Uso propuesto: alternar identificación, producción vocal y dictado sobre un mismo objetivo; exportar o registrar resultados y comprobar transferencia en una grabación nueva. No se da por existente una licencia institucional de la MPSD. Un resultado automático debe revisarse si el micrófono, la latencia o la tesitura afectan la captura.
 
 24.2 Perfect Ear [F19]
 El proveedor enumera comparación, identificación y lectura de intervalos; escalas; acordes, inversiones y progresiones; canto; lectura, percusión e imitación rítmica; lectura de notas y teoría. Uso propuesto: práctica individual breve de contrastes y registro de errores. La lectura de notas mostradas es alfabetización visual, mientras reconocer sonidos es escucha: no deben sumarse como si midieran lo mismo. La página no permite verificar cada opción de personalización o condición de acceso de todas las versiones; se revisarán en el dispositivo antes de diseñar una evaluación dependiente de ellas.
